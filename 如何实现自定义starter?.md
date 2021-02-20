@@ -93,7 +93,7 @@ public class FormatConfig {
     }
 }
 ```
-@ConditionalOnMissingClass: 当不存在某个类则初始化该bean
+@ConditionalOnMissingClass: 当不存在某个类则初始化该bean <br>
 @ConditionalOnClass: 当存在某个类则初始化该bean
 
 当客户端项目（指使用该starter的项目）中有依赖fastjson时，加载jsonProcessor，否则加载stringProcessor。
